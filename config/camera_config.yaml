@@ -1,0 +1,10 @@
+# 棋盘格参数
+checkerboard_args:
+  XX : 9 #标定板的中长度对应的角点的个数
+  YY : 6  #标定板的中宽度对应的角点的个数
+  L : 0.024 #标定板一格的长度  单位为米
+
+wrist_camera_serial: '242522072534'
+global_camera_serial: '243522072795'
+
+global_camera_args: LieTensor([ 0.3142, -0.1750,  0.4837,  0.3085, -0.0538,  0.7438,  0.5904])

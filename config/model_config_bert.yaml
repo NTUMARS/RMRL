@@ -1,0 +1,10 @@
+"emb_dim": 768  # Embedding dimension
+"vocab_size": 30540   # Embedding dimension
+"context_length": 64  # Context length
+"n_layers": 6  # Number of transformer layers
+"n_heads": 8  # Number of attention heads
+"drop_rate": 0.1  # Dropout rate
+"qkv_bias": True  # Use bias in QKV layers
+"func_size": 9  # Size of the output function space
+"max_input_tokens": 32  # Maximum number of new tokens to generate
+"output_length": 32

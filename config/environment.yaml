@@ -1,0 +1,24 @@
+sam2_checkpoint: "/media/xyc/47fb8c83-b9f5-49b4-9906-528163a4a1e3/Grounded-SAM-2/checkpoints/sam2.1_hiera_large.pt"
+sam2_model_config: "./configs/sam2.1/sam2.1_hiera_l.yaml"
+grounding_dino_config: "/media/xyc/47fb8c83-b9f5-49b4-9906-528163a4a1e3/Grounded-SAM-2/grounding_dino/groundingdino/config/GroundingDINO_SwinT_OGC.py"
+grounding_dino_checkpoint: "/media/xyc/47fb8c83-b9f5-49b4-9906-528163a4a1e3/Grounded-SAM-2/gdino_checkpoints/groundingdino_swint_ogc.pth"
+device: "cuda"
+robot_ip: "192.168.1.221"
+camera2_pose:
+  - 0.4071
+  - 0.0564
+  - 0.5415
+  - -0.9670
+  - -0.2546
+  - -0.0070
+  - 0.0033
+text_prompt: "Black Cell Plate"
+box_threshold: 0.8
+text_threshold: 0.5
+camera_intrinsics:
+  - [609.04144287, 0.0, 312.66888428]
+  - [0.0, 609.01556396, 250.56509399]
+  - [0.0, 0.0, 1.0]
+ground_plane: -74.0
+home_pose: [370, -310, 30, 180, 0, -50]
+camera_config_path: "/home/xyc/Marslab/PreciseVLA/config/camera_config.yaml"
